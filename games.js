@@ -1,5 +1,26 @@
 const games=[
   {
+  "title": "The Outer Worlds 2",
+  "appId": 1449110,
+  "hours": 22,
+  "score": null,
+  "preliminaryScore": 6,
+  "status": "in-progress",
+  "review": {
+    "liked": "Combat is interesting, with a large variety of weapons to choose from.",
+    "story": "The story is boring and has not managed to keep me interested.",
+    "disliked": "The missions and conversations are often boring. I have more fun shooting everyone than following the missions or engaging in dialogue. The graphics are decent, with a cartoon-like style, and the game occasionally crashes.",
+    "verdict": "After 22 hours, the combat and weapon variety are keeping me playing. My preliminary score is 6/10."
+  },
+  "tags": [
+    "RPG",
+    "Singleplayer",
+    "Action RPG",
+    "Open World",
+    "Exploration"
+  ]
+},
+  {
   "title": "The Alters",
   "appId": 1601570,
   "affiliate": {
