@@ -2,15 +2,15 @@ const games=[
   {
   "title": "The Outer Worlds 2",
   "appId": 1449110,
-  "hours": 22,
-  "score": null,
-  "preliminaryScore": 6,
-  "status": "in-progress",
+  "hours": 36.1,
+  "score": 6,
+  "status": "reviewed",
   "review": {
-    "liked": "Combat is interesting, with a large variety of weapons to choose from.",
-    "story": "The story is boring and has not managed to keep me interested.",
-    "disliked": "The missions and conversations are often boring. I have more fun shooting everyone than following the missions or engaging in dialogue. The graphics are decent, with a cartoon-like style, and the game occasionally crashes.",
-    "verdict": "After 22 hours, the combat and weapon variety are keeping me playing. My preliminary score is 6/10."
+    "liked": "The combat is interesting, especially because there is a large variety of weapons to choose from.",
+    "disliked": "The missions and conversations are boring. I often had more fun shooting everyone than talking to people or following the missions. The graphics are decent, with a cartoon-like style, and the game occasionally crashes.",
+    "story": "The story was boring and never managed to keep me interested. I expected more after enjoying the original game.",
+    "combat": "Combat was the most enjoyable part of the game. The wide selection of weapons kept it interesting, even when the missions themselves were not.",
+    "verdict": "I finished The Outer Worlds 2 after 36.1 hours of gameplay. My opinion has not changed since my initial impressions: the combat and weapon variety were interesting, but the boring story and missions, average cartoon-style graphics, and occasional crashes held the game back. My final score is 6/10."
   },
   "tags": [
     "RPG",
