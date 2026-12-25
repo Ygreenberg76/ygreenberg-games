@@ -40,3 +40,33 @@
 .browse-reviews-btn{flex:0 0 auto;display:inline-block;padding:14px 19px;border-radius:12px;background:#fff;color:#111;text-decoration:none;font-weight:800}
 .browse-reviews-btn:hover{transform:translateY(-1px)}
 @media(max-width:760px){.seo-intro{margin:22px 16px 0;padding:22px;display:block}.browse-reviews-btn{margin-top:18px}.nav-links{gap:10px}}
+
+/* YG Reviews — Beyond the Game: shared theme for every existing indexed review URL. */
+:root{color-scheme:dark;--yg-cyan:#82e7ff;--yg-ink:#edf4f9}
+body{font-family:Inter,'Segoe UI',Arial,sans-serif;background:#070b11;background-image:linear-gradient(90deg,#050a13ba,#050a1399),url('/assets/orbital.webp');background-size:cover;background-position:center;background-attachment:fixed;color:var(--yg-ink)}
+.review-page-header{background:#070f17ed;border-bottom:1px solid #294659;backdrop-filter:blur(12px)}
+.review-page-header nav{gap:20px}
+.review-page-header .brand{font-size:26px;letter-spacing:-.035em;border-left:2px solid var(--yg-cyan);padding-left:10px;font-weight:900}
+.review-page-header .brand span{color:var(--yg-cyan);font-size:15px;letter-spacing:.09em;margin-left:4px}
+.review-page-header .nav-links a{color:#b9cbd8}
+.review-page-header .nav-links a:hover{color:var(--yg-cyan)}
+.review-page{max-width:1030px;padding:48px 26px 70px}
+.review-page>h1{font-size:clamp(36px,5vw,60px);letter-spacing:-.04em;line-height:1.05;margin:12px 0}
+.review-page .eyebrow{color:#8fcde2}
+.review-page .muted{color:#bccbd5}
+.review-page-card{background:linear-gradient(150deg,#101b26f7,#0a131df7);border:1px solid #3a5a6c;border-radius:11px;box-shadow:0 20px 85px #020509c0}
+.review-page-art{max-height:400px;object-position:center;filter:saturate(.95)}
+.review-page-title h1{font-weight:800;letter-spacing:-.045em}
+.review-page-title .bigscore{color:var(--yg-cyan);background:#0c1c29;border:1px solid #3d768f;border-radius:7px;padding:5px 14px;font-size:clamp(30px,4vw,45px)}
+.review-page-card section{padding-top:20px;border-top:1px solid #253b4b;margin-top:24px}
+.review-page-card section h2{color:#b5efff;margin:0 0 11px;font-size:21px}
+.review-page-card section p{color:#c9d7e0;line-height:1.7;margin:0 0 8px}
+.review-page-card .tag-row span{background:#203543;border-color:#345366;color:#b8d2e3}
+.review-page-card a,.review-page-back a{color:var(--yg-cyan)}
+.review-page-card .loaded-buy-btn{color:#091823;background:var(--yg-cyan);border-color:#99eaff}
+.review-page-back{border-color:#344f5e}
+.review-index-item{background:#111e28eb;border:1px solid #345364;box-shadow:0 5px 15px #0003}
+.review-index-item:hover{border-color:var(--yg-cyan);box-shadow:0 0 22px #35b6dd26}
+.review-index-item span{color:#a8bfce}
+footer{background:#0b131be8;border-color:#263f4d;color:#a8bdca}
+@media(max-width:600px){body{background-attachment:scroll}.review-page{padding:25px 14px 45px}.review-page-title .bigscore{display:inline-block}.review-page-header nav{align-items:flex-start;flex-wrap:wrap}}
