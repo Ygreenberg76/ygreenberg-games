@@ -1,5 +1,27 @@
 const games=[
   {
+  "title": "Atomic Heart",
+  "appId": 668580,
+  "affiliate": {
+    "loaded": "https://go.loaded.com/5k6vdj"
+  },
+  "hours": 3,
+  "score": null,
+  "status": "in-progress",
+  "review": {
+    "liked": "The gameplay is interesting and the graphics are pretty good.",
+    "disliked": "The beginning was a little boring, but the game gets better the longer I play.",
+    "verdict": "After three hours, the game is becoming more enjoyable. It is still too early for a final score."
+  },
+  "tags": [
+    "Action",
+    "Adventure",
+    "RPG",
+    "Shooter",
+    "Singleplayer"
+  ]
+},
+  {
   "title": "The Outer Worlds 2",
   "appId": 1449110,
   "hours": 36.1,
